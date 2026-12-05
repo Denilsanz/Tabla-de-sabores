@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f3e9">
+  <meta name="description" content="Descubre nuestra tabla de sabores y encuentra tu favorito.">
+  <title>Tabla de Sabores | Un gusto para cada momento</title>
+  <style>
+    :root{--ink:#24352c;--muted:#69766d;--cream:#f8f3e9;--paper:#fffdf8;--green:#315b45;--lime:#d9e8be;--peach:#efb58f;--line:#e8e1d4;--shadow:0 18px 45px #35433212}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    header{padding:20px 0}.nav{display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:-.04em;font-size:1.2rem}.brand-mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--green);color:white;margin-right:8px;font-size:1rem}.navlinks{display:flex;gap:26px;font-size:.92rem;color:var(--muted)}.navlinks a{text-decoration:none}.navlinks a:hover{color:var(--green)}
+    .hero{display:grid;grid-template-columns:1.06fr .94fr;gap:44px;align-items:center;padding:60px 0 72px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-weight:800;font-size:.72rem;color:var(--green)}h1{font-family:Georgia,serif;font-size:clamp(3.3rem,7vw,6.5rem);line-height:.94;letter-spacing:-.065em;margin:18px 0 20px;font-weight:500}.hero p{font-size:1.1rem;line-height:1.7;color:var(--muted);max-width:500px}.button{display:inline-flex;align-items:center;gap:9px;background:var(--green);color:#fff;text-decoration:none;padding:14px 20px;border-radius:999px;font-weight:750;margin-top:14px;transition:transform .2s}.button:hover{transform:translateY(-2px)}.hero-art{min-height:420px;position:relative;display:grid;place-items:center}.orb{width:min(390px,85vw);aspect-ratio:1;border-radius:50%;background:#e5edda;position:absolute}.plate{position:relative;width:min(340px,73vw);aspect-ratio:1;background:#fffdf6;border-radius:50%;box-shadow:0 24px 55px #293a2b22;display:grid;place-items:center;border:12px solid #fff}.plate-inner{width:80%;height:80%;border:1px solid #eee5d3;border-radius:50%;display:grid;place-items:center;font-size:7rem;background:radial-gradient(circle,#fffaf0,#f7eddb)}.float-tag{position:absolute;background:white;padding:13px 17px;border-radius:16px;box-shadow:var(--shadow);font-weight:750}.tag-one{top:38px;right:0;transform:rotate(5deg)}.tag-two{bottom:45px;left:0;transform:rotate(-5deg)}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:25px}.section-head h2,.about h2{font:500 clamp(2rem,4vw,3rem)/1.1 Georgia,serif;letter-spacing:-.04em;margin:10px 0 0}.section-head p{color:var(--muted);margin:0}.menu{padding:44px 0 84px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{border:1px solid var(--line);border-radius:22px;padding:20px;background:var(--paper);text-align:left;cursor:pointer;transition:.2s;box-shadow:0 0 0 transparent;color:inherit}.card:hover,.card[aria-pressed="true"]{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9c9ad}.card[aria-pressed="true"]{outline:2px solid var(--green)}.card-top{display:flex;justify-content:space-between;align-items:center}.emoji{font-size:2.25rem;width:58px;height:58px;display:grid;place-items:center;background:#f4eddf;border-radius:18px}.price{font-weight:850;color:var(--green)}.card h3{font-size:1.08rem;margin:17px 0 5px}.card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.5}.detail{margin-top:22px;padding:28px;border-radius:24px;background:#e9efdf;display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px;min-height:145px}.detail h3{font:500 1.75rem Georgia,serif;margin:0 0 8px}.detail p{color:#526154;line-height:1.6;margin:0;max-width:750px}.detail .button{margin:0;background:#244735;white-space:nowrap}.about{padding:40px 0 90px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about-note{padding:32px;background:#f0dfcd;border-radius:26px;font:italic 1.4rem/1.5 Georgia,serif}.about p{color:var(--muted);line-height:1.8}.social{background:#294b39;color:white;padding:48px 0}.social-row{display:flex;justify-content:space-between;align-items:center;gap:24px}.social h2{font:500 2rem Georgia,serif;margin:0 0 8px}.social p{color:#d9e4d8;margin:0}.social-links{display:flex;gap:12px}.social-links a{background:#fff;color:#294b39;text-decoration:none;border-radius:999px;padding:13px 18px;font-weight:800}footer{padding:22px 0;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:12px}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:38px 0 48px;gap:14px}.hero-art{min-height:330px}.plate-inner{font-size:5.5rem}.navlinks{gap:12px;font-size:.8rem}.grid{grid-template-columns:repeat(2,1fr)}.section-head{align-items:start;flex-direction:column}.detail{grid-template-columns:1fr}.detail .button{justify-self:start}.about{grid-template-columns:1fr;padding-bottom:60px}.social-row{align-items:flex-start;flex-direction:column}}
+    @media(max-width:440px){.wrap{width:min(100% - 28px,1160px)}.brand{font-size:1rem}.navlinks{gap:9px}.navlinks a{font-size:.75rem}.grid{gap:10px}.card{padding:14px;border-radius:18px}.emoji{width:48px;height:48px;font-size:1.8rem}.card h3{font-size:.95rem}.price{font-size:.85rem}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav"><a class="brand" href="#inicio" style="text-decoration:none"><span class="brand-mark">✿</span>tabla de sabores</a><nav class="navlinks"><a href="#sabores">Sabores</a><a href="#historia">Nuestra idea</a><a href="#contacto">Contacto</a></nav></div></header>
+  <main>
+    <section class="wrap hero" id="inicio"><div><span class="eyebrow">Hecho para disfrutar</span><h1>Un gusto para cada momento.</h1><p>Una colección de sabores irresistibles, preparados con cariño y buenos ingredientes. Explora la tabla y descubre cuál será tu próximo favorito.</p><a class="button" href="#sabores">Explorar sabores <span aria-hidden="true">↓</span></a></div><div class="hero-art" aria-label="Ilustración de postres y frutas"><div class="orb"></div><div class="plate"><div class="plate-inner">🍨</div></div><div class="float-tag tag-one">✨ Hecho con cariño</div><div class="float-tag tag-two">🍓 Momentos ricos</div></div></section>
+    <section class="wrap menu" id="sabores"><div class="section-head"><div><span class="eyebrow">Nuestra selección</span><h2>Tabla de sabores</h2></div><p>Elige un producto para conocerlo mejor.</p></div><div class="grid" id="product-grid" aria-label="Productos disponibles"></div><article class="detail" id="product-detail" aria-live="polite"><div><h3>Tu próximo favorito te espera</h3><p>Selecciona cualquiera de los sabores para ver sus ingredientes, descripción y precio.</p></div><a class="button" href="#contacto">Consultar por WhatsApp</a></article></section>
+    <section class="wrap about" id="historia"><div><span class="eyebrow">Un poco de nosotros</span><h2>Sabores que se disfrutan y se comparten.</h2><p>En Tabla de Sabores creemos que cada antojo merece algo especial. Elige tu favorito, cuéntanos qué se te antoja y con gusto te ayudamos.</p></div><div class="about-note">“Los mejores momentos siempre tienen algo rico en la mesa.”</div></section>
+    <section class="social" id="contacto"><div class="wrap social-row"><div><h2>¿Se te antojó algo?</h2><p>Escríbenos y con gusto te atendemos.</p></div><div class="social-links"><a id="whatsapp-link" href="https://wa.me/000000000000" target="_blank" rel="noopener">☏ WhatsApp</a><a id="facebook-link" href="https://facebook.com/" target="_blank" rel="noopener">f Facebook</a></div></div></section>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> Tabla de Sabores</span><span>Preparado con cariño ✿</span></div></footer>
+  <script>
+    // Cambia aquí los nombres, precios y detalles por tus productos reales.
+    const products = [
+      {name:'Fresa cremosa',price:65,emoji:'🍓',category:'Favorito de la casa',description:'Fresas maduras con una mezcla suave y cremosa. Dulce, fresca y perfecta para cualquier momento.',ingredients:'Fresa, crema y un toque de vainilla.'},
+      {name:'Chocolate intenso',price:70,emoji:'🍫',category:'Para amantes del cacao',description:'Sabor profundo a chocolate con textura sedosa y un final delicioso.',ingredients:'Cacao, leche y crema.'},
+      {name:'Vainilla clásica',price:60,emoji:'🍦',category:'Un clásico',description:'Suave, aromática y sencilla: ese sabor que siempre se antoja.',ingredients:'Vainilla, leche y crema.'},
+      {name:'Mango tropical',price:65,emoji:'🥭',category:'Frutal y refrescante',description:'Mango jugoso con un toque tropical que alegra cada cucharada.',ingredients:'Mango y base cremosa.'},
+      {name:'Cookies & crema',price:75,emoji:'🍪',category:'Crujiente y cremoso',description:'Galletas de chocolate en una cremosa combinación que encanta.',ingredients:'Galleta de chocolate, leche y crema.'},
+      {name:'Café de la casa',price:70,emoji:'☕',category:'Con carácter',description:'Notas de café tostado en una mezcla equilibrada y suave.',ingredients:'Café, leche y crema.'},
+      {name:'Limón fresco',price:60,emoji:'🍋',category:'Cítrico y ligero',description:'Un toque cítrico, vibrante y refrescante para los días cálidos.',ingredients:'Limón y base cremosa.'},
+      {name:'Caramelo salado',price:75,emoji:'🍮',category:'Dulce con un toque especial',description:'Caramelo suave con una pizca de sal para realzar cada nota.',ingredients:'Caramelo, leche y una pizca de sal.'},
+      {name:'Coco tropical',price:70,emoji:'🥥',category:'Inspiración tropical',description:'Coco aromático y cremoso que sabe a una escapada tropical.',ingredients:'Coco, leche y crema.'},
+      {name:'Pistacho especial',price:85,emoji:'💚',category:'Selección especial',description:'Pistacho de sabor delicado con una textura rica y aterciopelada.',ingredients:'Pistacho, leche y crema.'},
+      {name:'Cheesecake de frutos rojos',price:80,emoji:'🫐',category:'Dulce y frutal',description:'El sabor del cheesecake se une a frutos rojos llenos de frescura.',ingredients:'Queso crema, frutos rojos y galleta.'},
+      {name:'Banano con canela',price:65,emoji:'🍌',category:'Casero y reconfortante',description:'Banano dulce acompañado de un cálido toque de canela.',ingredients:'Banano, canela y base cremosa.'},
+      {name:'Piña colada',price:75,emoji:'🍍',category:'Un viaje tropical',description:'Piña y coco se mezclan en un sabor alegre y muy refrescante.',ingredients:'Piña, coco y crema.'},
+      {name:'Menta con chocolate',price:75,emoji:'🌿',category:'Fresco y chocolatoso',description:'Menta fresca combinada con trocitos de chocolate crujiente.',ingredients:'Menta, chocolate y base cremosa.'},
+      {name:'Dulce de leche',price:70,emoji:'🍯',category:'Dulce favorito',description:'Un sabor suave y tradicional con notas de caramelo casero.',ingredients:'Dulce de leche, leche y crema.'}
+    ];
+    const money = value => `L ${value.toFixed(2)}`;
+    const grid = document.getElementById('product-grid');
+    const detail = document.getElementById('product-detail');
+    products.forEach((product,index)=>{
+      const card=document.createElement('button'); card.className='card'; card.type='button'; card.setAttribute('aria-pressed','false');
+      card.innerHTML=`<div class="card-top"><span class="emoji" aria-hidden="true">${product.emoji}</span><span class="price">${money(product.price)}</span></div><h3>${product.name}</h3><p>${product.category}</p>`;
+      card.addEventListener('click',()=>{
+        grid.querySelectorAll('.card').forEach(item=>item.setAttribute('aria-pressed','false')); card.setAttribute('aria-pressed','true');
+        detail.innerHTML=`<div><span class="eyebrow">${product.category}</span><h3>${product.emoji} ${product.name} · ${money(product.price)}</h3><p>${product.description}<br><strong>Ingredientes:</strong> ${product.ingredients}</p></div><a class="button" href="${contactUrl(product.name)}" target="_blank" rel="noopener">Pedir por WhatsApp</a>`;
+      }); grid.appendChild(card);
+    });
+    // Personaliza el número (código de país + número, sin + ni espacios) y la página de Facebook.
+    const whatsappNumber='000000000000';
+    const facebookPage='https://facebook.com/';
+    function contactUrl(product=''){return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(`Hola, quiero información sobre ${product}.`)}`}
+    document.getElementById('whatsapp-link').href=contactUrl('sus productos');
+    document.getElementById('facebook-link').href=facebookPage;
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
+
