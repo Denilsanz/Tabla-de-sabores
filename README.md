@@ -1,12 +1,12 @@
 # Tabla de Sabores
 
-Página web adaptable a celular para mostrar 15 sabores, sus precios y detalles interactivos.
+Sitio adaptable a celulares para mostrar 15 tablas de quesos y charcutería, opciones de regalo y bebidas, con fotos, precios estimados en lempiras y detalles al seleccionar cada producto.
 
 ## Personalizar
 
-Abre `index.html` y busca `const products` para editar nombres, precios, descripciones e ingredientes. Los precios de ejemplo están expresados en lempiras. Busca `whatsappNumber` y `facebookPage` para colocar el teléfono con código de país (solo números) y el enlace de la página de Facebook.
+Edita `const products` en `index.html` para cambiar nombres, descripciones y precios. Reemplaza `whatsappNumber` por el número con código de país (solo dígitos) y `facebookPage` por el enlace de tu página. Las fotos están en `images/`.
 
-## Publicar con GitHub Pages
+## Publicación
 
-En el repositorio, abre **Settings → Pages**, elige **Deploy from a branch**, selecciona `main` y la carpeta `/ (root)`, y guarda. GitHub mostrará la dirección publicada en esa misma sección.
+El sitio se publica con GitHub Pages desde la rama `main`, carpeta raíz.
 
